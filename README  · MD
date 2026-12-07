@@ -1,0 +1,20 @@
+# SHWASH – Professional Interior Car Detailing
+
+SEO landing page targeting the keyword **"swash car detailing"**.
+
+## Files
+- `index.html` – luxury, animated, responsive page with a 1000+ word semantic article (H1, H2, H3, lists, FAQ), responsive images with ALT text, meta tags, Open Graph and Article schema.
+- `robots.txt` – allows all crawlers and points to the sitemap.
+- `sitemap.xml` – lists the homepage and the interior detailing page.
+- `README.md` – this file.
+
+## SEO rules applied
+- Target keyword: swash car detailing (in title, meta description, H1, headings, body and image ALT text).
+- Anchor text **"Go Here"** appears once, in the second paragraph only, linking to https://www.shwash.co/interior-detailing.
+- No phone number and no call button anywhere on the page.
+
+## Deploy
+1. Upload all four files to the root of https://www.shwash.co/.
+2. Open `/robots.txt` and `/sitemap.xml` in a browser to confirm they load.
+3. Submit the sitemap in Google Search Console.
+4. Confirm every image loads. Images use HTTPS Unsplash URLs and hide themselves if one fails; replace any that do with your own photos.
